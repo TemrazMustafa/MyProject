@@ -1,0 +1,4 @@
+<RCC>
+    <qresource prefix="/textures"/>
+    <qresource lang="deutsch" prefix="/textures"/>
+</RCC>
